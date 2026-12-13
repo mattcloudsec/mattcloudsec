@@ -24,7 +24,7 @@ networking, and cloud security.
   -------------------------------------------------------------------------------------------------------
   Project                                                             Skills Demonstrated
   ------------------------------------------------------------------- -----------------------------------
-  [Build A Small Office Network In Packet Tracer](https://github.com/mattcloudsec/HostAWebsiteOnAmazonS3) - Deploying a static website using Amazon S3 and exploring bucket-level access controls.
+  [Build A Small Office Network In Packet Tracer](https://github.com/mattcloudsec/SmallOfficeNetwork/tree/main) - Building a small office network using packet tracer.
   
   [Set Up An AWS Account](https://github.com/mattcloudsec/SetUpAnAWSAccount) - AWS account configuration, IAM security, MFA, and billing monitoring.
 
