@@ -16,7 +16,7 @@ Cloud Security Engineering.
 
 ------------------------------------------------------------------------
 
-## ☁️ AWS Cloud Projects
+## ☁️ AWS Cloud / Networking Projects
 
 Hands-on projects documenting my development in AWS infrastructure,
 networking, and cloud security.
